@@ -1,0 +1,4 @@
+[general]
+description=Trace des parcelles agricoles candidates dans un GeoTIFF.
+about=Parcella trace des limites de parcelles à partir des contrastes visibles dans une image. Ce sont des propositions de travail, pas un relevé foncier. Tout se passe sur votre poste, sans modèle à télécharger. L'image doit être un GeoTIFF local, en coordonnées projetées en mètres et sans rotation. Le plugin utilise OpenCV, NumPy et GDAL, déjà installés avec QGIS.
+changelog=0.2.2 : métadonnées en anglais pour le dépôt de plugins, fichier de traduction française.

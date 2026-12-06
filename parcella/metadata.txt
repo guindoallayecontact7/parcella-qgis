@@ -1,0 +1,19 @@
+[general]
+name=Parcella
+qgisMinimumVersion=3.38
+version=0.2.2
+author=Allaye GUINDO
+email=guindo.allaye.contact@gmail.com
+copyright=Copyright (C) 2026 Allaye GUINDO
+description=Draws candidate agricultural field boundaries from a GeoTIFF image.
+about=Parcella traces field boundaries from the contrasts visible in an image. The result is a working proposal, not a land survey. Everything runs on your computer, with no model to download. The image must be a local GeoTIFF in a projected CRS in metres, with no rotation. The plugin uses OpenCV, NumPy and GDAL, which already come with QGIS.
+changelog=0.2.2: English metadata for the plugin repository, French translation file.
+category=Raster
+icon=icon.svg
+experimental=True
+deprecated=False
+hasProcessingProvider=False
+homepage=https://github.com/guindoallayecontact7/parcella-qgis
+tracker=https://github.com/guindoallayecontact7/parcella-qgis/issues
+repository=https://github.com/guindoallayecontact7/parcella-qgis
+tags=agriculture,parcels,field boundaries,segmentation,orthophoto,raster
